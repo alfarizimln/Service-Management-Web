@@ -1,0 +1,361 @@
+INFO - 2025-07-27 07:33:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:34:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:34:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:34:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:34:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:34:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:34:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:34:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:35:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:35:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:35:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:35:37 --> Query Bulan (Grouped): SELECT *
+FROM `transaksi`
+INFO - 2025-07-27 07:35:37 --> Bulan: 6, Tahun: 2025
+INFO - 2025-07-27 07:35:37 --> Result count: 2
+INFO - 2025-07-27 07:36:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:36:05 --> Query Bulan (Grouped): SELECT *
+FROM `transaksi`
+INFO - 2025-07-27 07:36:05 --> Bulan: 7, Tahun: 2025
+INFO - 2025-07-27 07:36:05 --> Result count: 2
+INFO - 2025-07-27 07:36:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:13 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:13 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:19 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:19 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:23 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:23 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:36:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:26 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:26 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:36:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:47 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:47 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:36:49 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:36:49 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:36:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:36:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:36:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:37:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:37:14 --> Query Bulan (Grouped): SELECT *
+FROM `transaksi`
+INFO - 2025-07-27 07:37:14 --> Bulan: 7, Tahun: 2025
+INFO - 2025-07-27 07:37:14 --> Result count: 2
+INFO - 2025-07-27 07:37:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:22 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:22 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:27 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:31 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:31 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:32 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:32 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:34 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:34 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:37:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:37 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:37 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:37:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:53 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:53 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:54 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:54 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:56 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:58 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:58 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:37:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-27 07:37:59 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-27 07:37:59 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-27 07:38:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:38:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:38:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:38:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-27 07:38:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

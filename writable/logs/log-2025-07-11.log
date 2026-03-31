@@ -1,0 +1,60 @@
+INFO - 2025-07-11 14:51:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-11 14:52:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-11 14:52:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-07-11 14:52:13 --> mysqli_sql_exception: Unknown column 'users.userid' in 'where clause' in D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\Model.php(196): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\BaseModel.php(563): CodeIgniter\Model->doFind(true, 'admin')
+#6 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\app\Controllers\Login.php(51): CodeIgniter\BaseModel->find('admin')
+#7 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Login->cekUser()
+#8 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#9 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIALMEMBUARWEBSERVIS\paktotot\aplikasibarangmasuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-07-11 14:52:13 --> Unknown column 'users.userid' in 'where clause'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `users`
+WHERE `users`.`userid` = :users.userid:', [...], false)
+ 2 SYSTEMPATH\Model.php(196): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(563): CodeIgniter\Model->doFind(true, 'admin')
+ 4 APPPATH\Controllers\Login.php(51): CodeIgniter\BaseModel->find('admin')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Login->cekUser()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-11 14:54:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-11 14:54:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-07-11 14:54:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-11 14:54:32 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-11 14:54:32 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-11 14:54:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-07-11 14:54:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelTransaksi is deprecated in APPPATH\Controllers\Transaksi.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-07-11 14:54:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\Transaksi::$modelDetail is deprecated in APPPATH\Controllers\Transaksi.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Transaksi->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIALMEMBUARWEBSERVIS\\paktotot\\aplikasibarangmasuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-07-11 14:56:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

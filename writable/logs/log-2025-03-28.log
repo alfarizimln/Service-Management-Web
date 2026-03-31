@@ -1,0 +1,76 @@
+INFO - 2025-03-28 03:00:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 03:05:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-28 03:32:02 --> Undefined array key "detsprnama"
+in APPPATH\Controllers\Sparepartmasuk.php on line 303.
+ 1 APPPATH\Controllers\Sparepartmasuk.php(303): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "detsprnama"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Sparepartmasuk.php', 303)
+ 2 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->editItem()
+ 3 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+CRITICAL - 2025-03-28 03:34:12 --> Undefined array key "detsprnama"
+in APPPATH\Controllers\Sparepartmasuk.php on line 303.
+ 1 APPPATH\Controllers\Sparepartmasuk.php(303): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "detsprnama"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Sparepartmasuk.php', 303)
+ 2 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->editItem()
+ 3 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-28 04:35:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 04:36:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 04:47:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-28 04:52:12 --> syntax error, unexpected token "=>", expecting ")"
+in APPPATH\Controllers\Sparepartmasuk.php on line 423.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Sparepartmasuk.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Sparepartmasuk')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Sparepartmasuk')
+ 4 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Sparepartmasuk', true)
+ 5 SYSTEMPATH\CodeIgniter.php(481): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-28 04:52:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-28 04:52:50 --> mysqli_sql_exception: Table 'dbservislaptop.detailsparepartmasuk' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('DELETE FROM `de...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `de...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `de...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(2790): CodeIgniter\Database\BaseConnection->query('DELETE FROM `de...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(423): CodeIgniter\Database\BaseBuilder->delete(Array)
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->hapusTransaksi()
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#10 {main}
+CRITICAL - 2025-03-28 04:52:50 --> Table 'dbservislaptop.detailsparepartmasuk' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2790): CodeIgniter\Database\BaseConnection->query('DELETE FROM `detailsparepartmasuk`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 APPPATH\Controllers\Sparepartmasuk.php(423): CodeIgniter\Database\BaseBuilder->delete([...])
+ 3 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->hapusTransaksi()
+ 4 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-28 04:53:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 04:53:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:10:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:12:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:12:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:12:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:16:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:17:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:17:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:19:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:19:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-28 05:19:52 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-28 05:19:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:20:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:21:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-03-28 05:21:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

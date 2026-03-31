@@ -1,0 +1,81 @@
+ERROR - 2025-03-14 15:38:31 --> mysqli_sql_exception: Can't create database 'dbservislaptop'; database exists in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('CREATE DATABASE...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('CREATE DATABASE...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE DATABASE...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\Forge.php(230): CodeIgniter\Database\BaseConnection->query('CREATE DATABASE...')
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Database\CreateDatabase.php(134): CodeIgniter\Database\Forge->createDatabase('dbservislaptop')
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\CreateDatabase->run(Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('db:create', Array)
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\spark(102): CodeIgniter\CLI\Console->run()
+#8 {main}
+ERROR - 2025-03-14 16:01:39 --> mysqli_sql_exception: Invalid default value for 'created_at' in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('CREATE TABLE `k...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `k...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `k...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\Forge.php(546): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `k...')
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Database\Migrations\2025-03-14-154025_Kategori.php(32): CodeIgniter\Database\Forge->createTable('kategori')
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(877): App\Database\Migrations\Kategori->up()
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(188): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\spark(102): CodeIgniter\CLI\Console->run()
+#11 {main}
+ERROR - 2025-03-14 16:02:30 --> mysqli_sql_exception: Failed to add the foreign key constraint. Missing column 'id_kategori' for constraint 'sparepart_masuk_kategori_foreign' in the referenced table 'kategori' in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('CREATE TABLE `s...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `s...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `s...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\Forge.php(546): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `s...')
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Database\Migrations\2025-03-14-155218_Sparepartmasuk.php(50): CodeIgniter\Database\Forge->createTable('sparepart_masuk')
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(877): App\Database\Migrations\SparepartMasuk->up()
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(188): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\spark(102): CodeIgniter\CLI\Console->run()
+#11 {main}
+ERROR - 2025-03-14 16:03:45 --> mysqli_sql_exception: Failed to add the foreign key constraint. Missing column 'id_kategori' for constraint 'sparepart_masuk_kategori_foreign' in the referenced table 'kategori' in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('CREATE TABLE `s...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `s...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `s...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\Forge.php(546): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `s...')
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Database\Migrations\2025-03-14-155218_Sparepartmasuk.php(49): CodeIgniter\Database\Forge->createTable('sparepart_masuk')
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(877): App\Database\Migrations\SparepartMasuk->up()
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(188): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\spark(102): CodeIgniter\CLI\Console->run()
+#11 {main}
+ERROR - 2025-03-14 16:04:55 --> mysqli_sql_exception: Failed to add the foreign key constraint. Missing column 'id_kategori' for constraint 'sparepart_masuk_kategori_foreign' in the referenced table 'kategori' in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('CREATE TABLE `s...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `s...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `s...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\Forge.php(546): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `s...')
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Database\Migrations\2025-03-14-155218_Sparepartmasuk.php(50): CodeIgniter\Database\Forge->createTable('sparepart_masuk')
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(877): App\Database\Migrations\SparepartMasuk->up()
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(188): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\spark(102): CodeIgniter\CLI\Console->run()
+#11 {main}
+ERROR - 2025-03-14 16:06:34 --> mysqli_sql_exception: Failed to add the foreign key constraint. Missing column 'id_kategori' for constraint 'sparepart_masuk_kategori_foreign' in the referenced table 'kategori' in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('CREATE TABLE `s...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `s...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `s...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\Forge.php(546): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `s...')
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Database\Migrations\2025-03-14-155218_Sparepartmasuk.php(50): CodeIgniter\Database\Forge->createTable('sparepart_masuk')
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(877): App\Database\Migrations\SparepartMasuk->up()
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MigrationRunner.php(188): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\spark(102): CodeIgniter\CLI\Console->run()
+#11 {main}

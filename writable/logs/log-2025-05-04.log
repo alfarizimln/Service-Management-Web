@@ -1,0 +1,473 @@
+INFO - 2025-05-04 05:19:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:19:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:21:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:22:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:22:48 --> [DEPRECATED] Creation of dynamic property App\Controllers\Kategori::$kategori is deprecated in APPPATH\Controllers\Kategori.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Kategori->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:22:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:23:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:23:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:23:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:23:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:23:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:23:39 --> [DEPRECATED] Creation of dynamic property App\Controllers\Kategori::$kategori is deprecated in APPPATH\Controllers\Kategori.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Kategori->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:23:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:23:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\Kategori::$kategori is deprecated in APPPATH\Controllers\Kategori.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Kategori->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:23:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:23:43 --> [DEPRECATED] Creation of dynamic property App\Controllers\Kategori::$kategori is deprecated in APPPATH\Controllers\Kategori.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Kategori->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:23:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:23:44 --> [DEPRECATED] Creation of dynamic property App\Controllers\Kategori::$kategori is deprecated in APPPATH\Controllers\Kategori.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Kategori->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:23:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:23:46 --> [DEPRECATED] Creation of dynamic property App\Controllers\Kategori::$kategori is deprecated in APPPATH\Controllers\Kategori.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Kategori->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:23:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:23:50 --> [DEPRECATED] Creation of dynamic property App\Controllers\Satuan::$satuan is deprecated in APPPATH\Controllers\Satuan.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Satuan->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:23:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:23:55 --> [DEPRECATED] Creation of dynamic property App\Controllers\Jenis::$jenis is deprecated in APPPATH\Controllers\Jenis.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Jenis->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:24:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:24:00 --> [DEPRECATED] Creation of dynamic property App\Controllers\Jenis::$jenis is deprecated in APPPATH\Controllers\Jenis.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Jenis->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:24:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:24:11 --> [DEPRECATED] Creation of dynamic property App\Controllers\Jenis::$jenis is deprecated in APPPATH\Controllers\Jenis.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Jenis->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 05:46:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:46:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:46:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:46:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 05:47:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-05-04 05:47:00 --> [DEPRECATED] Creation of dynamic property App\Controllers\Satuan::$satuan is deprecated in APPPATH\Controllers\Satuan.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Satuan->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:28:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:28:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:28:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:28:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:29:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:32:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:33:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:34:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:34:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:34:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:34:33 --> Undefined array key "tglfaktur"
+in APPPATH\Controllers\Servismasuk.php on line 269.
+ 1 APPPATH\Controllers\Servismasuk.php(269): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "tglfaktur"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Servismasuk.php', 269)
+ 2 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('40daed4bad9b80ad388a02bb8ac6a9f5ae8c231d')
+ 3 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:34:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:34:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:36:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:36:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:37:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:38:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:41:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:41:22 --> Undefined variable $kategori
+in APPPATH\Views\servismasuk\editservismasuk.php on line 51.
+ 1 APPPATH\Views\servismasuk\editservismasuk.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kategori', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php', 51)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/editservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(271): view('servismasuk/editservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('40daed4bad9b80ad388a02bb8ac6a9f5ae8c231d')
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:41:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:41:57 --> Undefined variable $kategori
+in APPPATH\Views\servismasuk\editservismasuk.php on line 51.
+ 1 APPPATH\Views\servismasuk\editservismasuk.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kategori', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php', 51)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/editservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(271): view('servismasuk/editservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('40daed4bad9b80ad388a02bb8ac6a9f5ae8c231d')
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:41:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:42:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 12:42:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:42:05 --> Undefined variable $kategori
+in APPPATH\Views\servismasuk\editservismasuk.php on line 51.
+ 1 APPPATH\Views\servismasuk\editservismasuk.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kategori', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php', 51)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/editservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(271): view('servismasuk/editservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('a4af521f53b2a442a5579e5f49e98d295699a78c')
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:47:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:47:27 --> Undefined variable $servis
+in APPPATH\Views\servismasuk\editservismasuk.php on line 15.
+ 1 APPPATH\Views\servismasuk\editservismasuk.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $servis', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php', 15)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/editservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(271): view('servismasuk/editservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('a4af521f53b2a442a5579e5f49e98d295699a78c')
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:50:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:50:05 --> Undefined variable $servis
+in APPPATH\Views\servismasuk\editservismasuk.php on line 20.
+ 1 APPPATH\Views\servismasuk\editservismasuk.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $servis', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php', 20)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/editservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(271): view('servismasuk/editservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('a4af521f53b2a442a5579e5f49e98d295699a78c')
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:50:13 --> Undefined variable $kategori
+in APPPATH\Views\servismasuk\editservismasuk.php on line 51.
+ 1 APPPATH\Views\servismasuk\editservismasuk.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kategori', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php', 51)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/editservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(271): view('servismasuk/editservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('a4af521f53b2a442a5579e5f49e98d295699a78c')
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:54:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:54:21 --> Undefined variable $kategori
+in APPPATH\Views\servismasuk\editservismasuk.php on line 50.
+ 1 APPPATH\Views\servismasuk\editservismasuk.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $kategori', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php', 50)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\editservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/editservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(274): view('servismasuk/editservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('a4af521f53b2a442a5579e5f49e98d295699a78c')
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:58:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:58:22 --> Call to a member function getNumRows() on array
+in APPPATH\Controllers\Servismasuk.php on line 267.
+ 1 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('a4af521f53b2a442a5579e5f49e98d295699a78c')
+ 2 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 12:59:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 12:59:53 --> Undefined array key "faktur"
+in APPPATH\Controllers\Servismasuk.php on line 270.
+ 1 APPPATH\Controllers\Servismasuk.php(270): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "faktur"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Servismasuk.php', 270)
+ 2 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->edit('a4af521f53b2a442a5579e5f49e98d295699a78c')
+ 3 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:03:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:03:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:04:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:04:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:04:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:04:42 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:05:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:05:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:05:54 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:06:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:09:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:09:21 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:09:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:09:31 --> Undefined array key "pelanggan.nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "pelanggan.nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:10:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:10:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:10:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:10:49 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:14:44 --> Declaration of App\Models\Modelservismasuk::paginate($perPage = null, $group = 'default') must be compatible with CodeIgniter\BaseModel::paginate(?int $perPage = null, string $group = 'default', ?int $page = null, int $segment = 0)
+in APPPATH\Models\Modelservismasuk.php on line 28.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2025-05-04 13:14:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:14:59 --> Declaration of App\Models\Modelservismasuk::paginate($perPage = null, $group = 'default') must be compatible with CodeIgniter\BaseModel::paginate(?int $perPage = null, string $group = 'default', ?int $page = null, int $segment = 0)
+in APPPATH\Models\Modelservismasuk.php on line 28.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+INFO - 2025-05-04 13:16:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:16:59 --> Call to a member function paginate() on null
+in APPPATH\Controllers\Servismasuk.php on line 221.
+ 1 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 2 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:18:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:18:27 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:18:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:18:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:18:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:18:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:19:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:20:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:20:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:20:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:23:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:24:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:24:10 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:25:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:25:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:25:16 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:27:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:27:11 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:27:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:27:23 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:27:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:27:24 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:27:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:27:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:27:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:27:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:27:37 --> Undefined array key "nama_pelanggan"
+in APPPATH\Views\servismasuk\getservismasuk.php on line 55.
+ 1 APPPATH\Views\servismasuk\getservismasuk.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_pelanggan"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php', 55)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\servismasuk\\getservismasuk.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('servismasuk/getservismasuk', [], true)
+ 5 APPPATH\Controllers\Servismasuk.php(219): view('servismasuk/getservismasuk', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:27:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:28:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-04 13:28:09 --> syntax error, unexpected identifier "z", expecting ";"
+in APPPATH\Models\Modelservismasuk.php on line 21.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Models\\Modelservismasuk.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Modelservismasuk')
+ 3 APPPATH\Controllers\Servismasuk.php(206): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Modelservismasuk')
+ 4 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Servismasuk->data()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Servismasuk))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-05-04 13:28:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:28:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:28:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:28:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:28:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-04 13:28:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

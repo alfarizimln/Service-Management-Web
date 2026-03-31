@@ -1,0 +1,51 @@
+WARNING - 2025-03-19 07:30:10 --> [DEPRECATED] Creation of dynamic property App\Controllers\Satuan::$satuan is deprecated in APPPATH\Controllers\Satuan.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Satuan->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-19 07:30:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-19 07:30:14 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:184
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(184): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'dbservislaptop', 3306, '', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Satuan.php(26): CodeIgniter\BaseModel->paginate(5, 'satuan')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Satuan->index()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Satuan))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Satuan.php(26): CodeIgniter\BaseModel->paginate(5, 'satuan')
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Satuan->index()
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Satuan))
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#11 {main}
+CRITICAL - 2025-03-19 07:30:14 --> Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1699): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows`
+FROM `satuan`', [], false)
+ 3 SYSTEMPATH\Model.php(599): CodeIgniter\Database\BaseBuilder->countAllResults(false)
+ 4 SYSTEMPATH\BaseModel.php(1203): CodeIgniter\Model->countAllResults(false)
+ 5 APPPATH\Controllers\Satuan.php(26): CodeIgniter\BaseModel->paginate(5, 'satuan')
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Satuan->index()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Satuan))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')

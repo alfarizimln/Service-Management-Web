@@ -1,0 +1,766 @@
+WARNING - 2025-03-25 01:44:13 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 01:44:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 01:44:20 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 01:44:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 01:45:03 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 01:45:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 01:45:06 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 01:45:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-03-25 07:28:37 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:28:37 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:28:44 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:28:44 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:29:15 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:29:15 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:30:33 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:30:33 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:33:48 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:33:48 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:33:49 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:33:49 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:34:16 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:34:16 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:36:29 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:36:29 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:36:38 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:36:38 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:39:41 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:39:41 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:40:14 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:40:14 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:41:29 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:41:29 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:41:30 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:41:30 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:41:31 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:41:31 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:41:38 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:41:38 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:41:52 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:41:52 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:41:53 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:41:53 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:50:23 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:50:23 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 07:51:15 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 07:51:15 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 13:43:06 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 13:43:06 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+ERROR - 2025-03-25 13:50:06 --> mysqli_sql_exception: Table 'dbservislaptop.sprkode' doesn't exist in D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', Array)
+#6 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\app\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+#7 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+#8 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+#9 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 D:\Kuliah\TUTORIAL MEMBUAR WEB SERVIS\pak totot\aplikasi baran g masuk\SERVISLAPTOP\system\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTOR...')
+#12 {main}
+CRITICAL - 2025-03-25 13:50:06 --> Table 'dbservislaptop.sprkode' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `temp_sparepartmasuk`
+JOIN `sprkode` ON `sprkode`=`detsprkode`
+WHERE `detfaktur` = :detfaktur:', [...], false)
+ 2 SYSTEMPATH\Model.php(871): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\Modeltempsparepartmasuk.php(16): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Sparepartmasuk.php(22): App\Models\Modeltempsparepartmasuk->tampilDataTemp('')
+ 5 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 6 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-03-25 13:55:21 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:55:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:55:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:55:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:55:46 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:55:46 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:55:51 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:55:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:56:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:56:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:56:18 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:56:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:56:22 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:56:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:56:38 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:56:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 13:56:38 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 13:56:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 14:21:07 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 14:21:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2025-03-25 14:21:40 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 14:21:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-25 14:28:01 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Sparepartmasuk.php on line 42.
+ 1 APPPATH\Controllers\Sparepartmasuk.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Sparepartmasuk.php', 42)
+ 2 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->ambilDataSparepart()
+ 3 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+CRITICAL - 2025-03-25 14:53:01 --> Trying to access array offset on value of type null
+in APPPATH\Controllers\Sparepartmasuk.php on line 42.
+ 1 APPPATH\Controllers\Sparepartmasuk.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Sparepartmasuk.php', 42)
+ 2 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->ambilDataSparepart()
+ 3 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+CRITICAL - 2025-03-25 15:36:43 --> Undefined array key "brgkode"
+in APPPATH\Views\sparepartmasuk\datatemp.php on line 22.
+ 1 APPPATH\Views\sparepartmasuk\datatemp.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "brgkode"', 'D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\sparepartmasuk\\datatemp.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Views\\sparepartmasuk\\datatemp.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1188): CodeIgniter\View\View->render('sparepartmasuk/datatemp', [], true)
+ 5 APPPATH\Controllers\Sparepartmasuk.php(27): view('sparepartmasuk/datatemp', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\Sparepartmasuk->dataTemp()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sparepartmasuk))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+WARNING - 2025-03-25 16:13:49 --> [DEPRECATED] Creation of dynamic property App\Controllers\Sparepart::$sparepart is deprecated in APPPATH\Controllers\Sparepart.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\Sparepart->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
+INFO - 2025-03-25 16:13:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-03-25 17:07:32 --> Unclosed '{' on line 10
+in APPPATH\Controllers\Sparepartmasuk.php on line 106.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\app\\Controllers\\Sparepartmasuk.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Sparepartmasuk')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Sparepartmasuk')
+ 4 SYSTEMPATH\CodeIgniter.php(877): class_exists('\\App\\Controllers\\Sparepartmasuk', true)
+ 5 SYSTEMPATH\CodeIgniter.php(481): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('D:\\Kuliah\\TUTORIAL MEMBUAR WEB SERVIS\\pak totot\\aplikasi baran g masuk\\SERVISLAPTOP\\public\\index.php')
